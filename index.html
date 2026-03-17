@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FF ERROR_777 PRESET 🎯</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Poppins:wght@300;600;800&display=swap');
+
+        body {
+            background: #050505;
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .gaming-font { font-family: 'Black Ops One', system-ui; }
+
+        .glass-card {
+            background: linear-gradient(145deg, #121214, #0a0a0a);
+            border: 1px solid #1f1f23;
+            border-radius: 20px;
+            transition: 0.4s ease;
+        }
+
+        .glass-card:hover {
+            border-color: #ff003c;
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(255, 0, 60, 0.2);
+        }
+
+        .btn-premium {
+            background: linear-gradient(90deg, #ff003c, #ff4b2b);
+            transition: 0.3s;
+        }
+
+        .btn-premium:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(255, 0, 60, 0.6);
+        }
+
+        /* Floating Support Buttons */
+        .fab-support {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 100;
+        }
+
+        .icon-btn {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            transition: 0.3s;
+        }
+
+        .icon-btn:hover { transform: scale(1.2) rotate(10deg); }
+        .wp-btn { background: #25D366; }
+        .imo-btn { background: #00a2ed; }
+
+        /* Hidden Scrollbar */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-thumb { background: #ff003c; border-radius: 10px; }
+    </style>
+</head>
+<body class="p-4">
+
+    <!-- 1. Login/Registration Screen -->
+    <div id="auth-screen" class="min-h-screen flex items-center justify-center animate__animated animate__fadeIn">
+        <div class="glass-card p-10 w-full max-w-sm text-center border-t-4 border-red-600">
+            <h1 class="gaming-font text-4xl mb-2 text-red-600">ERROR_777 💀</h1>
+            <p class="text-gray-400 mb-8 text-sm uppercase tracking-widest">Premium Setup Store</p>
+            <input id="reg-name" type="text" placeholder="Enter Your Name 👤" class="w-full bg-[#111] p-4 rounded-lg mb-6 outline-none border border-gray-800 focus:border-red-600">
+            <button onclick="startApp()" class="w-full btn-premium p-4 rounded-lg font-black tracking-widest uppercase">Register Now 🔓</button>
+        </div>
+    </div>
+
+    <!-- 2. Main Store Screen -->
+    <div id="main-screen" class="hidden">
+        <header class="text-center py-10 animate__animated animate__zoomIn">
+            <h1 class="gaming-font text-5xl md:text-7xl text-white">ERROR_777 🔥</h1>
+            <p class="text-red-500 font-bold tracking-widest mt-2 uppercase">Xiaomi • Poco • Redmi • Mi</p>
+        </header>
+
+        <!-- Brand Selection Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto pb-20">
+            
+            <!-- Xiaomi -->
+            <div onclick="openOrder('Xiaomi')" class="glass-card p-6 flex flex-col items-center cursor-pointer animate__animated animate__fadeInUp" style="animation-delay: 0.1s;">
+                <img src="https://img.icons8.com/color/144/xiaomi.png" class="w-20 mb-4" alt="Xiaomi">
+                <h3 class="font-bold text-xl uppercase">Xiaomi</h3>
+                <p class="text-red-500 font-bold mt-2">150 TK 💸</p>
+            </div>
+
+            <!-- Poco -->
+            <div onclick="openOrder('Poco')" class="glass-card p-6 flex flex-col items-center cursor-pointer animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+                <img src="https://www.po.co/favicon.ico" class="w-20 h-20 rounded-full bg-yellow-500 p-2 mb-4" alt="Poco">
+                <h3 class="font-bold text-xl uppercase">Poco</h3>
+                <p class="text-red-500 font-bold mt-2">150 TK 💸</p>
+            </div>
+
+            <!-- Redmi -->
+            <div onclick="openOrder('Redmi')" class="glass-card p-6 flex flex-col items-center cursor-pointer animate__animated animate__fadeInUp" style="animation-delay: 0.3s;">
+                <img src="https://img.icons8.com/fluency/144/mi-logo.png" class="w-20 mb-4" alt="Redmi">
+                <h3 class="font-bold text-xl uppercase">Redmi</h3>
+                <p class="text-red-500 font-bold mt-2">150 TK 💸</p>
+            </div>
+
+            <!-- Mi -->
+            <div onclick="openOrder('Mi')" class="glass-card p-6 flex flex-col items-center cursor-pointer animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+                <img src="https://img.icons8.com/color/144/xiaomi.png" class="w-20 brightness-150 mb-4" alt="Mi">
+                <h3 class="font-bold text-xl uppercase">Mi</h3>
+                <p class="text-red-500 font-bold mt-2">150 TK 💸</p>
+            </div>
+
+        </div>
+
+        <!-- Hidden Promo/Admin Section -->
+        <div class="max-w-xs mx-auto text-center mt-20 opacity-30 hover:opacity-100 transition">
+            <input id="promo-code" type="text" placeholder="Have a Promo Code? 🎁" class="w-full bg-transparent border-b border-gray-700 p-2 text-center outline-none focus:border-red-600">
+            <button onclick="checkPromo()" class="text-xs text-gray-600 mt-2 uppercase tracking-widest">Apply Code</button>
+        </div>
+    </div>
+
+    <!-- 3. Order Modal -->
+    <div id="order-modal" class="fixed inset-0 bg-black/95 hidden flex items-center justify-center z-[200] p-6">
+        <div class="glass-card p-8 w-full max-w-md animate__animated animate__zoomIn border-red-600">
+            <h2 id="order-title" class="gaming-font text-2xl text-red-500 mb-2"></h2>
+            <p class="text-gray-400 text-sm mb-6 italic">Send 150 TK and give your WP number below.</p>
+            
+            <input id="wp-number" type="number" placeholder="WhatsApp Number 📱" class="w-full bg-[#111] p-4 rounded-xl mb-4 border border-gray-800 outline-none focus:border-red-500">
+            
+            <button onclick="confirmOrder()" class="w-full btn-premium p-4 rounded-xl font-bold tracking-widest uppercase">Order Now ✅</button>
+            <button onclick="closeModal()" class="w-full mt-4 text-gray-500 text-sm">Cancel</button>
+        </div>
+    </div>
+
+    <!-- 4. Hidden Dashboard (Admin) -->
+    <div id="hidden-dashboard" class="fixed inset-0 bg-[#050505] hidden z-[300] p-6 overflow-y-auto">
+        <div class="flex justify-between items-center mb-8">
+            <h2 class="gaming-font text-3xl text-red-600">ORDER LIST 💀</h2>
+            <button onclick="closeDashboard()" class="text-gray-400 bg-gray-900 px-4 py-2 rounded-lg">Logout</button>
+        </div>
+        <div id="order-container" class="space-y-4">
+            <!-- Orders come here -->
+        </div>
+    </div>
+
+    <!-- Support Icons -->
+    <div class="fab-support">
+        <a href="https://wa.me/01871557782" target="_blank" class="icon-btn wp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:01871557782" class="icon-btn imo-btn">
+            <i class="fas fa-comment-dots"></i>
+        </a>
+    </div>
+
+    <script>
+        let userName = "";
+        let selectedBrand = "";
+        let orders = JSON.parse(localStorage.getItem('error777_orders')) || [];
+
+        function startApp() {
+            const name = document.getElementById('reg-name').value;
+            if(name.trim().length < 2) {
+                alert("Please enter your name! 👤");
+                return;
+            }
+            userName = name;
+            document.getElementById('auth-screen').classList.add('hidden');
+            document.getElementById('main-screen').classList.remove('hidden');
+        }
+
+        function openOrder(brand) {
+            selectedBrand = brand;
+            document.getElementById('order-title').innerText = brand + " ERROR_777 🔴";
+            document.getElementById('order-modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('order-modal').classList.add('hidden');
+        }
+
+        function confirmOrder() {
+            const wp = document.getElementById('wp-number').value;
+            if(wp.length < 10) {
+                alert("Please enter a valid WhatsApp Number! 📱");
+                return;
+            }
+
+            const orderData = {
+                id: Date.now(),
+                user: userName,
+                brand: selectedBrand,
+                phone: wp,
+                time: new Date().toLocaleString()
+            };
+
+            orders.push(orderData);
+            localStorage.setItem('error777_orders', JSON.stringify(orders));
+            alert("Order Success! 🚀 We will contact you soon.");
+            closeModal();
+        }
+
+        // Hidden System using Promo Code
+        function checkPromo() {
+            const code = document.getElementById('promo-code').value;
+            if(code === "CX_") {
+                openDashboard();
+            } else {
+                alert("ভুল প্রোমো কোড! এটা না ❌");
+            }
+        }
+
+        function openDashboard() {
+            document.getElementById('hidden-dashboard').classList.remove('hidden');
+            renderOrders();
+        }
+
+        function closeDashboard() {
+            document.getElementById('hidden-dashboard').classList.add('hidden');
+        }
+
+        function renderOrders() {
+            const container = document.getElementById('order-container');
+            container.innerHTML = "";
+            
+            if(orders.length === 0) {
+                container.innerHTML = "<p class='text-center text-gray-700 mt-10'>No orders yet! 📭</p>";
+                return;
+            }
+
+            orders.forEach(order => {
+                container.innerHTML += `
+                    <div class="glass-card p-6 flex justify-between items-center border-l-4 border-red-600 animate__animated animate__fadeInUp">
+                        <div>
+                            <p class="font-bold text-lg text-white">${order.user}</p>
+                            <p class="text-red-500 font-bold uppercase text-xs tracking-widest">${order.brand} - ERROR_777</p>
+                            <p class="text-green-500 mt-1">WP: ${order.phone}</p>
+                            <p class="text-[10px] text-gray-600">${order.time}</p>
+                        </div>
+                        <button onclick="deleteOrder(${order.id})" class="bg-red-600/20 text-red-500 p-3 rounded-full hover:bg-red-600 hover:text-white transition">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                `;
+            });
+        }
+
+        function deleteOrder(id) {
+            orders = orders.filter(o => o.id !== id);
+            localStorage.setItem('error777_orders', JSON.stringify(orders));
+            renderOrders();
+        }
+    </script>
+</body>
+</html>
